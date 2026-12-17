@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Sinh Thái Xanh",
+  "description": "Cổng quản lý cấp mã thành viên, cấp đơn, thu nhập và quét QR đăng ký cấp mã cho Hệ Sinh Thái Xanh.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
